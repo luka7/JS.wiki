@@ -1,8 +1,7 @@
 Welcome to the JS wiki!
 
 ## $.Layer
-`
-$(obj).layer(param, complete).fn() //param = obj, complete = Fn
+`$(obj).layer(param, complete).fn() //param = obj, complete = Fn
 $(obj).layer() //toggle display
 $(obj).layer('show') //show
 $(obj).layer('hide') //hide
@@ -27,5 +26,4 @@ $(obj).layer({
 
 
 Method :
-    destroy() //obj 제거
-`
+    destroy() //obj 제거`
