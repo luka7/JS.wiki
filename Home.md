@@ -1,7 +1,8 @@
 Welcome to the JS wiki!
 
 ## $.Layer
-
+$(obj).layer(param, complete).method() //param = obj, complete = Fn
+레이어 컨트롤 + 확장 기능이 있는 jQuery 플러그인입니다.
 
 	$(obj).layer(param, complete).fn() //param = obj, complete = Fn
 	$(obj).layer() //toggle display
@@ -31,3 +32,22 @@ Welcome to the JS wiki!
 jQuery Plugin :: jsonExpression 0.9
 json 데이터를 돔 형태로 파싱하거나 dom생성을 쉽게 하는 jQuery 플러그인입니다.
 주로 하이브리드 앱 제작시 또는 data와 view가 분리되는 경우에 쓰시면 됩니다. dom 생성은 편한 방식으로 아무렇게나...
+
+	jsonData = "./data.json"
+	jsonparams = {
+		page:'127',
+		sq:'free'
+		}
+		var expressionJson = function(){
+		return [
+			'li', {className: 'li'}, [
+				'span', {className: 'num'}, this.num,
+				'a', {href:this.link}, [
+					'img', {src: this.img}, null,
+					'span', {className:'subject', id:'spanID'},this.subject
+				],
+			'span', {className: 'date'}, this.date
+			]
+
+		]
+	}
