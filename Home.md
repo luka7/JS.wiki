@@ -24,6 +24,10 @@ Welcome to the JS wiki!
 
 	Method :>
 	    destroy() //obj 제거
-	    getSize() //obj 위치값 리턴
+	    getSize() //크기 값 리턴
 
 
+## $.jsonExpress
+jQuery Plugin :: jsonExpression 0.9
+json 데이터를 돔 형태로 파싱하거나 dom생성을 쉽게 하는 jQuery 플러그인입니다.
+주로 하이브리드 앱 제작시 또는 data와 view가 분리되는 경우에 쓰시면 됩니다. dom 생성은 편한 방식으로 아무렇게나...
