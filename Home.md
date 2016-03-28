@@ -12,7 +12,7 @@ Welcome to the JS wiki!
 	$(obj).layer({
 	    display: false,
             blur: false, //boolean 레이어 이외의 body>* 요소에 토글 class
-            modal:false, //boolean esc 키 컨트롤, 닫기 전에 모든 이벤트 무시
+            modal:true, //boolean esc 키 컨트롤, 닫기 전에 모든 이벤트 무시
             align: false, // 레이어 출력위치
             activeClassName : 'layer-active',  //string 레이어가 show 상태일때 부여되는 클래스
             closeTrigger : 'layer-close',  //string 닫기버튼 data-trigger="layer-close" or 셀랙터
